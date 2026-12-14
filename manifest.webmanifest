@@ -1,0 +1,12 @@
+{
+  "name": "여행 노트",
+  "short_name": "여행 노트",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2a3a",
+  "theme_color": "#1b2a3a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
